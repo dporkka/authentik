@@ -7,11 +7,11 @@ requires-python = "==3.13.*"
 dependencies = [
   "argon2-cffi==25.1.0",
   "channels==4.3.1",
-  "cryptography==45.0.5",
+  "cryptography==46.0.6",
   "dacite==1.9.2",
   "deepmerge==2.0",
   "defusedxml==0.7.1",
-  "django==5.2.7",
+  "django==5.2.12",
   "django-channels-postgres",
   "django-countries==7.6.1",
   "django-cte==2.0.0",
@@ -79,7 +79,7 @@ dependencies = [
 dev = [
   "aws-cdk-lib==2.188.0",
   "bandit==1.8.3",
-  "black==25.1.0",
+  "black==26.3.1",
   "bpython==0.25",
   "channels[daphne]==4.3.1",
   "codespell==2.4.1",
